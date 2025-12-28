@@ -1,0 +1,15 @@
+{
+  "best_value_pr_auc": 0.7647422451722834,
+  "params": {
+    "eta": 0.030710573677773714,
+    "max_depth": 10,
+    "min_child_weight": 22,
+    "subsample": 0.8394633936788146,
+    "colsample_bytree": 0.6624074561769746,
+    "gamma": 0.7799726016810132,
+    "reg_lambda": 0.0017775399007348214,
+    "reg_alpha": 5.314343038625026
+  },
+  "num_boost_round": 1021,
+  "early_stopping_rounds": 50
+}

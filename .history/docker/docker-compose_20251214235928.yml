@@ -1,0 +1,30 @@
+# docker-compose.yml
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: fraud-api
+    command: uvicorn src.api.main:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./artifacts:/app/artifacts  # Share model artifacts
+      - ./data:/app/data            # Share data
+    environment:
+      - CONFIG_PATH=src/config/config.yaml
+
+  dashboard:
+    build: .
+    container_name: fraud-dashboard
+    # Note: We rely on the internal network alias 'api' to talk to the backend
+    command: streamlit run src/dashboard/app.py --server.port 8501 --server.address 0.0.0.0
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./artifacts:/app/artifacts
+      - ./data:/app/data
+    environment:
+      - API_URL=http://api:8000  # <--- Points to the 'api' service name above
+    depends_on:
+      - api

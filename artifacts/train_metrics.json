@@ -1,0 +1,20 @@
+{
+  "pr_auc": 0.7647422451722834,
+  "roc_auc": 0.9550551327026001,
+  "confusion_matrix": [
+    [
+      77482,
+      2466
+    ],
+    [
+      577,
+      2311
+    ]
+  ],
+  "scale_pos_weight": 27.680256210508094,
+  "best_iteration": 1020,
+  "best_score": 0.7647159821446274,
+  "used_optuna": true,
+  "num_boost_round": 1021,
+  "early_stopping_rounds": 50
+}

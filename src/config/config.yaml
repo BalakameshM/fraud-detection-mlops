@@ -1,0 +1,14 @@
+data:
+  silver_s3_prefix: "s3://bala-fraud-detection-mlops-195937844014-aps1/silver/train_joined/"
+  max_files: 50
+  max_rows_per_file: 50000
+  random_state: 42
+
+paths:
+  interim_preprocessed: "data/interim/silver_sample_preprocessed.parquet"
+  processed_dir: "data/processed"
+  artifacts_dir: "artifacts"
+
+mlflow:
+  experiment: "fraud-detection"
+  enabled: true

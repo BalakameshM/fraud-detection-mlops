@@ -1,0 +1,11 @@
+{
+  "features_checked": 555,
+  "psi_mean": 1.0839846932616086e-05,
+  "psi_p95": 4.826830503424878e-05,
+  "psi_max": 0.00016853136852315798,
+  "warn_count": 0,
+  "alert_count": 0,
+  "threshold_warn": 0.1,
+  "threshold_alert": 0.2,
+  "excluded_freq_features_count": 6
+}
